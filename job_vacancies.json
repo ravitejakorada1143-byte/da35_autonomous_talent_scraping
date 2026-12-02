@@ -1,0 +1,201 @@
+{
+    "industry": "IT / Software Development",
+    "source_url": "https://www.python.org/jobs/",
+    "total_jobs": 19,
+    "jobs": [
+        {
+            "job_title": "Software Developer Intern (Python / Full-Stack)",
+            "company": "Nestack Technologies Pvt Ltd",
+            "location": "Hyderabad, Telangana, India",
+            "skills": [],
+            "experience": "Not specified",
+            "job_description": "Not specified",
+            "source_url": "https://www.python.org/jobs/8228/"
+        },
+        {
+            "job_title": "Senior Image Analysis Software Engineer",
+            "company": "Nick Gilbert Neurofibromatosis Research Institute",
+            "location": "Detroit, Michigan, USA",
+            "skills": [],
+            "experience": "Not specified",
+            "job_description": "Not specified",
+            "source_url": "https://www.python.org/jobs/8219/"
+        },
+        {
+            "job_title": "Internet Measurement Researcher (Censorship & Proxies)",
+            "company": "TGScope",
+            "location": "Remote, Remote, North America, Europe",
+            "skills": [
+                "Internet Measurement",
+                "Network Protocols"
+            ],
+            "experience": "Not specified",
+            "job_description": "Not specified",
+            "source_url": "https://www.python.org/jobs/8213/"
+        },
+        {
+            "job_title": "Research Scientist, Coordinated Networks & Information Integrity",
+            "company": "TGScope",
+            "location": "Remote, Remote, North America, Europe",
+            "skills": [
+                "Network Science",
+                "Graph Analysis"
+            ],
+            "experience": "Not specified",
+            "job_description": "Not specified",
+            "source_url": "https://www.python.org/jobs/8212/"
+        },
+        {
+            "job_title": "Research Engineer, Multilingual Semantic Search",
+            "company": "TGScope",
+            "location": "Remote, Remote, North America, Europe",
+            "skills": [
+                "Information Retrieval",
+                "Semantic Search"
+            ],
+            "experience": "Not specified",
+            "job_description": "Not specified",
+            "source_url": "https://www.python.org/jobs/8211/"
+        },
+        {
+            "job_title": "Senior Python Developer",
+            "company": "Eliassen Group",
+            "location": "Denver, US",
+            "skills": [
+                "AI",
+                "AWS Lambda",
+                "Cloud",
+                "EC2",
+                "ElasticSearch",
+                "Support",
+                "Linux",
+                "Machine Learning",
+                "NoSQL",
+                "PostgreSQL"
+            ],
+            "experience": "Not specified",
+            "job_description": "Not specified",
+            "source_url": "https://www.python.org/jobs/8206/"
+        },
+        {
+            "job_title": "Data/ML Engineer (Python)",
+            "company": "Odette Technologies",
+            "location": "Remote / Hybrid, North Carolina, USA",
+            "skills": [],
+            "experience": "Not specified",
+            "job_description": "Not specified",
+            "source_url": "https://www.python.org/jobs/8205/"
+        },
+        {
+            "job_title": "Backend Software Engineering",
+            "company": "UNICEF",
+            "location": "Remote, Remote",
+            "skills": [],
+            "experience": "Not specified",
+            "job_description": "Not specified",
+            "source_url": "https://www.python.org/jobs/8195/"
+        },
+        {
+            "job_title": "Agentic Python Engineer",
+            "company": "Evaboot",
+            "location": "Remote, Worldwide",
+            "skills": [],
+            "experience": "Not specified",
+            "job_description": "Not specified",
+            "source_url": "https://www.python.org/jobs/8188/"
+        },
+        {
+            "job_title": "Senior Python Engineer (Barcelona-based / Relocation support to Barcelona)",
+            "company": "Manychat",
+            "location": "Barcelona, Spain",
+            "skills": [],
+            "experience": "Not specified",
+            "job_description": "Not specified",
+            "source_url": "https://www.python.org/jobs/8180/"
+        },
+        {
+            "job_title": "Junior Machine Learning Engineer",
+            "company": "HFT Architecture",
+            "location": "Remote, Worldwide",
+            "skills": [],
+            "experience": "Not specified",
+            "job_description": "Not specified",
+            "source_url": "https://www.python.org/jobs/8176/"
+        },
+        {
+            "job_title": "Machine Learning Engineer",
+            "company": "HFT Architecture",
+            "location": "Remote, Worldwide",
+            "skills": [],
+            "experience": "Not specified",
+            "job_description": "Not specified",
+            "source_url": "https://www.python.org/jobs/8175/"
+        },
+        {
+            "job_title": "Python Backend Engineer",
+            "company": "Uvik Software",
+            "location": "Tallinn, Harju County, Estonia",
+            "skills": [],
+            "experience": "Not specified",
+            "job_description": "Not specified",
+            "source_url": "https://www.python.org/jobs/8174/"
+        },
+        {
+            "job_title": "Senior Staff Engineer - Origination & New Products",
+            "company": "tem",
+            "location": "Remote (UK / EU), Remote (UK / EU), Remote (UK / EU)",
+            "skills": [],
+            "experience": "Not specified",
+            "job_description": "Not specified",
+            "source_url": "https://www.python.org/jobs/8139/"
+        },
+        {
+            "job_title": "ML Engineer",
+            "company": "Micro1",
+            "location": "Remote, Worlwide, Worldwide",
+            "skills": [],
+            "experience": "Not specified",
+            "job_description": "Not specified",
+            "source_url": "https://www.python.org/jobs/8136/"
+        },
+        {
+            "job_title": "Software Engineer, Full Stack (Python, Java, Rust, C#, C++)",
+            "company": "Gridnaut Recruiting",
+            "location": "Remote, Remote, Worldwide",
+            "skills": [
+                "Python",
+                "Full Stack"
+            ],
+            "experience": "Not specified",
+            "job_description": "Not specified",
+            "source_url": "https://www.python.org/jobs/8135/"
+        },
+        {
+            "job_title": "SENIOR Back-End Python Engineer - FULLY REMOTE-WORLDWIDE",
+            "company": "ActivePrime, Inc.",
+            "location": "REMOTE, REMOTE",
+            "skills": [],
+            "experience": "Not specified",
+            "job_description": "Not specified",
+            "source_url": "https://www.python.org/jobs/8134/"
+        },
+        {
+            "job_title": "Agentic Python Engineer",
+            "company": "Evaboot",
+            "location": "Remote, Remote/Worldwide, Remote/Worldwide, Remote",
+            "skills": [],
+            "experience": "Not specified",
+            "job_description": "Not specified",
+            "source_url": "https://www.python.org/jobs/8133/"
+        },
+        {
+            "job_title": "Senior Python Developer",
+            "company": "Adzuna",
+            "location": "Remote (within 2 hours of London timezone), Remote",
+            "skills": [],
+            "experience": "Not specified",
+            "job_description": "Not specified",
+            "source_url": "https://www.python.org/jobs/8131/"
+        }
+    ]
+}

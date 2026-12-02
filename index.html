@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TalentAI - Talent Scraping Agent</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="brand">
+            <div class="brand-icon">T</div>
+
+            <div>
+                <h2>TalentAI</h2>
+                <p>Autonomous Talent Scraping Agent</p>
+            </div>
+        </div>
+
+        <div class="status">
+            <span class="status-dot"></span>
+            System Ready
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Welcome -->
+        <section class="welcome">
+            <h1>Talent Discovery Dashboard</h1>
+            <p>Discover and extract IT job opportunities automatically.</p>
+        </section>
+
+        <!-- Scraping Section -->
+        <section class="search-card">
+
+            <h2>Start Talent Scraping</h2>
+
+            <p>Enter a website URL to discover job vacancies.</p>
+
+            <label for="industry">Industry</label>
+
+            <select id="industry">
+                <option value="IT / Software Development">
+                    IT / Software Development
+                </option>
+            </select>
+
+            <label for="websiteUrl">Website URL</label>
+
+            <div class="search-input">
+
+                <input
+                    type="url"
+                    id="websiteUrl"
+                    placeholder="https://example.com/careers"
+                >
+
+                <button id="scrapeBtn">
+                    Start Scraping
+                </button>
+
+            </div>
+
+            <p id="message" class="message"></p>
+
+        </section>
+
+        <!-- Statistics -->
+        <section class="stats">
+
+            <div class="stat-card">
+                <p>Total Jobs</p>
+                <h2 id="totalJobs">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Companies</p>
+                <h2 id="totalCompanies">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Locations</p>
+                <h2 id="totalLocations">0</h2>
+            </div>
+
+        </section>
+
+        <!-- Job Vacancies -->
+        <section class="jobs-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <h2>Extracted Job Vacancies</h2>
+                    <p>AI-extracted recruitment opportunities</p>
+                </div>
+
+                <button id="downloadBtn" class="download-btn">
+                    Download JSON
+                </button>
+
+            </div>
+
+            <!-- Search and Filters -->
+            <div class="filters">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search by job title or company..."
+                >
+
+                <input
+                    type="text"
+                    id="locationFilter"
+                    placeholder="Filter by location..."
+                >
+
+            </div>
+
+            <div class="result-count" id="resultCount">
+                Showing 0 jobs
+            </div>
+
+            <!-- Table -->
+            <div class="table-wrapper">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Job Title</th>
+                            <th>Company</th>
+                            <th>Location</th>
+                            <th>Skills</th>
+                            <th>Experience</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="jobsTable">
+
+                        <tr>
+                            <td colspan="5" class="empty">
+                                Loading job vacancies...
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>Day 35 | Autonomous Talent Scraping Agent</p>
+        <p>Powered by Context.dev and OpenRouter</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
